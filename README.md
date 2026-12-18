@@ -49,18 +49,7 @@
 ◆ **DESIGN E APRESENTAÇÃO**<br>
 <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>Figma</kbd> <kbd>Photoshop</kbd> <kbd>Premiere Pro</kbd>
 
-## <img src="profile/titulo-atividade.svg" width="880" alt="04 / Atividade" />
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=beatryzdevsky&show_icons=true&hide_rank=true&hide=stars&count_private=true&locale=pt-br&custom_title=Meu%20GitHub&bg_color=15101a&title_color=ff5c9e&icon_color=b48cff&text_color=f5edf3&border_color=33243b" height="165" alt="Estatísticas do GitHub">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=beatryzdevsky&layout=compact&locale=pt-br&bg_color=15101a&title_color=ff5c9e&text_color=f5edf3&border_color=33243b" height="165" alt="Linguagens mais usadas">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=beatryzdevsky&bg_color=15101a&color=f5edf3&line=ff5c9e&point=b48cff&area=true&area_color=ff5c9e&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20no%20%C3%BAltimo%20m%C3%AAs" width="880" alt="Gráfico de contribuições no último mês">
-</p>
-
-## <img src="profile/titulo-contato.svg" width="880" alt="05 / Contato" />
+## <img src="profile/titulo-contato.svg" width="880" alt="04 / Contato" />
 
 <div align="center">
 

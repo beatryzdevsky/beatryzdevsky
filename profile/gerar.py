@@ -13,8 +13,7 @@ TITLES = [
     ("sobre", "01", "whoami", "Sobre"),
     ("construo", "02", "ls ~/devsky/", "O que eu construo"),
     ("stack", "03", "cat stack.txt", "Tecnologias"),
-    ("atividade", "04", "git log --stat", "Atividade"),
-    ("contato", "05", "echo $CONTATO", "Contato"),
+    ("contato", "04", "echo $CONTATO", "Contato"),
 ]
 
 ABOUT = [
