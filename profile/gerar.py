@@ -137,7 +137,7 @@ def main():
     files = {
         **{f"titulo-{slug}.svg": title(num, cmd, label) for slug, num, cmd, label in TITLES},
         **{f"card-{slug}.svg": card(*rest) for slug, *rest in CARDS},
-        "sobre.svg": about(),
+        "whoami.svg": about(),
         "rodape.svg": footer(),
     }
     for name, content in files.items():
