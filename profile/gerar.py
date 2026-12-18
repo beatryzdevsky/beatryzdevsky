@@ -19,7 +19,7 @@ TITLES = [
 ABOUT = [
     ("nome", '"Beatryz Couto"'),
     ("trabalho", '"Dev de chatbots e IA na Devsky · ChatX"'),
-    ("local", '"Minas Gerais, Brasil"'),
+    ("local", '"Vila Velha, ES, Brasil"'),
     ("faz", '["chatbots", "agentes de IA", "WhatsApp Flows"]'),
     ("também", '["IA de voz", "integrações", "automações"]'),
 ]
