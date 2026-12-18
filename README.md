@@ -15,7 +15,7 @@
 ## <img src="profile/titulo-sobre.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/whoami.svg" width="880" alt="Beatryz Couto, dev de chatbots e IA na Devsky (ChatX), Vila Velha, Espírito Santo. Faz chatbots, agentes de IA, WhatsApp Flows, IA de voz, integrações e automações.">
+  <img src="profile/bea.svg" width="880" alt="Beatryz Couto, dev de chatbots e IA na Devsky (ChatX), Vila Velha, ES. Faz chatbots, agentes de IA, WhatsApp Flows, IA de voz, integrações e automações.">
 </p>
 
 ## <img src="profile/titulo-construo.svg" width="880" alt="02 / O que eu construo" />

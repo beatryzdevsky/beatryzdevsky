@@ -19,7 +19,7 @@ TITLES = [
 ABOUT = [
     ("nome", '"Beatryz Couto"'),
     ("trabalho", '"Dev de chatbots e IA na Devsky · ChatX"'),
-    ("local", '"Vila Velha, ES, Brasil"'),
+    ("local", '"Vila Velha, ES"'),
     ("faz", '["chatbots", "agentes de IA", "WhatsApp Flows"]'),
     ("também", '["IA de voz", "integrações", "automações"]'),
 ]
@@ -137,7 +137,7 @@ def main():
     files = {
         **{f"titulo-{slug}.svg": title(num, cmd, label) for slug, num, cmd, label in TITLES},
         **{f"card-{slug}.svg": card(*rest) for slug, *rest in CARDS},
-        "whoami.svg": about(),
+        "bea.svg": about(),
         "rodape.svg": footer(),
     }
     for name, content in files.items():
